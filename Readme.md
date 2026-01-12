@@ -174,15 +174,6 @@ Monitor your learning journey with comprehensive analytics.
 - Mark questions as "retaken" after studying
 - Track which topics need more attention
 
-**Performance by Topic:**
-
-![Topic Performance](screenshots/topic_performance.png)
-
-- Visual breakdown of accuracy by document
-- Identify your strongest and weakest subjects
-- Charts powered by Plotly for interactive exploration
-
----
 
 ### 5. 🗂️ Document Management
 
