@@ -1,0 +1,393 @@
+{
+  "quiz_history": [
+    {
+      "quiz_id": "eebeb5c2-3fca-4a74-80bd-476acbe7df2a",
+      "timestamp": "2026-01-11T21:54:07.496879",
+      "selected_documents": [
+        "All Documents"
+      ],
+      "questions": [
+        {
+          "question": "What is the primary role of the Kernel in an operating system?",
+          "options": [
+            "To manage high-level user applications only.",
+            "To provide an interface between the user and the hardware components.",
+            "To solely manage network communication.",
+            "To execute all application programs directly without supervision."
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "Which of the following statements accurately describes a difference between a process and a thread?",
+          "options": [
+            "Processes take less time to terminate compared to threads.",
+            "Threads are independent programs under execution, while processes reside within them.",
+            "Process creation time is generally longer compared to thread creation time.",
+            "Thread context switching takes more time than process context switching."
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "According to the content, what defines a Bounded-Input Bounded-Output (BIBO) Stable system?",
+          "options": [
+            "Every unbounded input sequence produces a bounded output sequence.",
+            "Every bounded input sequence produces a bounded output sequence.",
+            "The system's impulse response is absolutely summable.",
+            "It is a system where the output always equals the input."
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "What is a characteristic feature of a Network Operating System (NOS)?",
+          "options": [
+            "It prevents client PCs from accessing remote services.",
+            "It operates exclusively on single-user systems.",
+            "It supports multiple user accounts and enables concurrent access to shared resources.",
+            "A NOS server is typically a single-tasking system."
+          ],
+          "correct_answer": 2
+        }
+      ],
+      "user_answers": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "score": 1,
+      "total": 4,
+      "percentage": 25.0
+    },
+    {
+      "quiz_id": "81e76703-3e4d-4599-8034-4f5e35029f04",
+      "timestamp": "2026-01-11T22:01:50.780667",
+      "selected_documents": [
+        "All Documents"
+      ],
+      "questions": [
+        {
+          "question": "Which of the following Python assignments correctly represents a complex numeric type, as shown in Example 4.2.3?",
+          "options": [
+            "x = 1",
+            "y = 2.8",
+            "z = 3 + 2j",
+            "data = \"Helo World\""
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "According to Listing 4.6, which built-in Python function is used to check the data type of a variable?",
+          "options": [
+            "print()",
+            "type()",
+            "value()",
+            "check_type()"
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "What is the primary purpose of Python Packages, as described in the content?",
+          "options": [
+            "To change the core syntax of Python for specific applications.",
+            "To install additional functionality for different topics, rather than having everything built into Python's core.",
+            "To compile Python code into a standalone executable file.",
+            "To manage memory allocation within Python programs."
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "When opening a file in Python, which parameter for the `open()` function is used to read data from an existing file, with 'r' being its default value and raising an error if the file does not exist?",
+          "options": [
+            "\"x\"",
+            "\"w\"",
+            "\"r\"",
+            "\"a\""
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "Based on the ranking mentioned in the content (Figure 1.2), in which year was Python identified as the most popular Programming Language?",
+          "options": [
+            "2017",
+            "2018",
+            "2019",
+            "2020"
+          ],
+          "correct_answer": 1
+        }
+      ],
+      "user_answers": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "score": 3,
+      "total": 5,
+      "percentage": 60.0
+    },
+    {
+      "quiz_id": "3895cd93-7a3a-41c8-99fd-4d41522cdc05",
+      "timestamp": "2026-01-11T22:04:07.620373",
+      "selected_documents": [
+        "Python Programming.pdf"
+      ],
+      "questions": [
+        {
+          "question": "According to the provided content, when was Python first released?",
+          "options": [
+            "1985",
+            "1991",
+            "1997",
+            "2000"
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "Which Python library is explicitly imported and used for plotting a Sine function in the provided code snippet?",
+          "options": [
+            "numpy",
+            "pandas",
+            "matplotlib.pyplot",
+            "scikit-learn"
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "For Android App Development using Android Studio, which programming language is mentioned in the content?",
+          "options": [
+            "Swift",
+            "Java",
+            "C++",
+            "C#"
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "Which of the following accurately describes Python, according to the content?",
+          "options": [
+            "Compiled, Low-level, Proprietary",
+            "Interpreted, High-level, General-purpose",
+            "Markup, Scripting, Domain-specific",
+            "Assembly, Event-driven, Static"
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "What is the primary function of `PIP` in Python, as described in the content?",
+          "options": [
+            "To perform complex mathematical calculations",
+            "To manage Python packages",
+            "To create graphical user interfaces",
+            "To debug Python code"
+          ],
+          "correct_answer": 1
+        }
+      ],
+      "user_answers": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "score": 3,
+      "total": 5,
+      "percentage": 60.0
+    },
+    {
+      "quiz_id": "28cbd917-b2eb-4de4-9716-c98fd0644c49",
+      "timestamp": "2026-01-12T22:54:32.357493",
+      "selected_documents": [
+        "Python Programming.pdf"
+      ],
+      "questions": [
+        {
+          "question": "How can strings be defined in Python, according to the provided text?",
+          "options": [
+            "Only using single quotation marks.",
+            "Only using double quotation marks.",
+            "Using either single or double quotation marks.",
+            "Using backticks."
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "Which Python package is identified as the 'fundamental package for scientific computing' in the provided text?",
+          "options": [
+            "SciPy",
+            "statistics",
+            "NumPy",
+            "Math"
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "What is described as an integrated development environment (IDE) from Microsoft, with C as its default programming language?",
+          "options": [
+            "Spyder",
+            "Python IDLE",
+            "Visual Studio",
+            "Visual Studio Code"
+          ],
+          "correct_answer": 2
+        },
+        {
+          "question": "The text describes Python as what type of programming language?",
+          "options": [
+            "Compiled",
+            "Interpreted",
+            "Object-oriented",
+            "Procedural"
+          ],
+          "correct_answer": 1
+        },
+        {
+          "question": "According to the text, what is the main function of `https://pypi.org`?",
+          "options": [
+            "To provide official Python tutorials and examples.",
+            "To search for, download, and install Python Packages.",
+            "To host the Python Standard Library documentation.",
+            "To compile Python code online."
+          ],
+          "correct_answer": 1
+        }
+      ],
+      "user_answers": [
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "score": 4,
+      "total": 5,
+      "percentage": 80.0
+    }
+  ],
+  "wrong_questions": [
+    {
+      "question": "Which of the following statements accurately describes a difference between a process and a thread?",
+      "options": [
+        "Processes take less time to terminate compared to threads.",
+        "Threads are independent programs under execution, while processes reside within them.",
+        "Process creation time is generally longer compared to thread creation time.",
+        "Thread context switching takes more time than process context switching."
+      ],
+      "correct_answer": 2,
+      "user_answer": 3,
+      "topic": "Mixed Topics",
+      "timestamp": "2026-01-11T21:54:07.496921",
+      "retaken": false
+    },
+    {
+      "question": "According to the content, what defines a Bounded-Input Bounded-Output (BIBO) Stable system?",
+      "options": [
+        "Every unbounded input sequence produces a bounded output sequence.",
+        "Every bounded input sequence produces a bounded output sequence.",
+        "The system's impulse response is absolutely summable.",
+        "It is a system where the output always equals the input."
+      ],
+      "correct_answer": 1,
+      "user_answer": 0,
+      "topic": "Mixed Topics",
+      "timestamp": "2026-01-11T21:54:07.496934",
+      "retaken": false
+    },
+    {
+      "question": "What is a characteristic feature of a Network Operating System (NOS)?",
+      "options": [
+        "It prevents client PCs from accessing remote services.",
+        "It operates exclusively on single-user systems.",
+        "It supports multiple user accounts and enables concurrent access to shared resources.",
+        "A NOS server is typically a single-tasking system."
+      ],
+      "correct_answer": 2,
+      "user_answer": 0,
+      "topic": "Mixed Topics",
+      "timestamp": "2026-01-11T21:54:07.496945",
+      "retaken": false
+    },
+    {
+      "question": "Which of the following Python assignments correctly represents a complex numeric type, as shown in Example 4.2.3?",
+      "options": [
+        "x = 1",
+        "y = 2.8",
+        "z = 3 + 2j",
+        "data = \"Helo World\""
+      ],
+      "correct_answer": 2,
+      "user_answer": 1,
+      "topic": "Mixed Topics",
+      "timestamp": "2026-01-11T22:01:50.780709",
+      "retaken": false
+    },
+    {
+      "question": "Based on the ranking mentioned in the content (Figure 1.2), in which year was Python identified as the most popular Programming Language?",
+      "options": [
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "correct_answer": 1,
+      "user_answer": 0,
+      "topic": "Mixed Topics",
+      "timestamp": "2026-01-11T22:01:50.780719",
+      "retaken": false
+    },
+    {
+      "question": "According to the provided content, when was Python first released?",
+      "options": [
+        "1985",
+        "1991",
+        "1997",
+        "2000"
+      ],
+      "correct_answer": 1,
+      "user_answer": 2,
+      "topic": "Python Programming.pdf",
+      "timestamp": "2026-01-11T22:04:07.620412",
+      "retaken": false
+    },
+    {
+      "question": "For Android App Development using Android Studio, which programming language is mentioned in the content?",
+      "options": [
+        "Swift",
+        "Java",
+        "C++",
+        "C#"
+      ],
+      "correct_answer": 1,
+      "user_answer": 2,
+      "topic": "Python Programming.pdf",
+      "timestamp": "2026-01-11T22:04:07.620421",
+      "retaken": false
+    },
+    {
+      "question": "The text describes Python as what type of programming language?",
+      "options": [
+        "Compiled",
+        "Interpreted",
+        "Object-oriented",
+        "Procedural"
+      ],
+      "correct_answer": 1,
+      "user_answer": 0,
+      "topic": "Python Programming.pdf",
+      "timestamp": "2026-01-12T22:54:32.357523",
+      "retaken": false
+    }
+  ],
+  "topic_performance": {
+    "All Documents": {
+      "correct": 4,
+      "total": 9
+    },
+    "Python Programming.pdf": {
+      "correct": 7,
+      "total": 10
+    }
+  }
+}

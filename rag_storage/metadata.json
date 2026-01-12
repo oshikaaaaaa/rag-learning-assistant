@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "Python Programming.pdf",
+    "upload_date": "2026-01-11T21:59:57.361151",
+    "num_chunks": 260,
+    "size": 3463729,
+    "file_path": "rag_storage/documents/Python Programming.pdf"
+  },
+  {
+    "filename": "Chapter_3_1680330011833.pdf",
+    "upload_date": "2026-01-12T22:26:45.161372",
+    "num_chunks": 58,
+    "size": 391789,
+    "file_path": "rag_storage/documents/Chapter_3_1680330011833.pdf"
+  },
+  {
+    "filename": "cv_final.pdf",
+    "upload_date": "2026-01-12T22:47:28.667363",
+    "num_chunks": 8,
+    "size": 105439,
+    "file_path": "rag_storage/documents/cv_final.pdf"
+  }
+]
