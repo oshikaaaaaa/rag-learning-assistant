@@ -5,8 +5,6 @@ import os
 
 load_dotenv()  # loads .env file
 
-
-
 # API Keys
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 

@@ -21,16 +21,7 @@ app.add_middleware(
 for router_module in [documents, chat, quiz, progress]:
     app.include_router(router_module.router)
 
-# DEBUG: log all registered routes so you can confirm routers were included
-import logging
-logger = logging.getLogger("uvicorn")  # uvicorn prints INFO-level logs to console
-for r in app.routes:
-    path = getattr(r, "path", None)
-    methods = getattr(r, "methods", None)
-    endpoint = getattr(r, "endpoint", None)
-    logger.info(f"Registered route: path={path} methods={methods} endpoint={endpoint}")
-    print(f"Registered route: path={path} methods={methods} endpoint={endpoint}")
-# ...existing code...
+
 @app.get("/")
 async def root():
     return {
